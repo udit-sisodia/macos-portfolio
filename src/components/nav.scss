@@ -1,0 +1,20 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding-inline:1rem;
+    padding-block: 0.5rem;
+    background-color: rgba(255, 255, 255, 0.147);
+    backdrop-filter: blur(70px);
+    width: 100%;
+
+    .left{
+        display: flex;
+        gap: 0.75rem;
+    }
+    .right{
+        display: flex;
+        gap: 1rem;
+    }
+}

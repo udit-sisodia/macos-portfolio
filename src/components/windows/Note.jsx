@@ -1,0 +1,26 @@
+import React from 'react'
+import Markdown from 'react-markdown'
+import SyntaxHighlighter from 'react-syntax-highlighter'
+import {atelierDuneDark} from "react-syntax-highlighter/dist/esm/styles/hljs"
+import MacWindow from './MacWindow'
+import { useEffect,useState } from 'react'
+import "./note.scss"
+
+const Note = ({ windowName, setWindowsState }) => {
+const [markdown, setmarkdown] = useState("")
+
+useEffect(() => {
+    fetch("/note.txt").then(res => res.text()).then(text => setmarkdown(text))
+}, [])
+
+  return (
+    <MacWindow windowName={windowName} setWindowsState={setWindowsState}>
+        <div className="note-window">
+            {markdown ? <SyntaxHighlighter language="typescript" style={atelierDuneDark}>{markdown}</SyntaxHighlighter> : <p>Loading...</p>}
+        </div>
+
+    </MacWindow>
+  )
+}
+
+export default Note

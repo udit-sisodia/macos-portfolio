@@ -1,0 +1,13 @@
+.note-window{
+    padding: 0.9rem;
+    overflow-y: scroll;
+    height: 100%;
+    font-size: 0.85rem;
+    padding-bottom: 10rem;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+
+     pre{
+        background-color: transparent !important;
+    }
+}

@@ -1,0 +1,11 @@
+.spotify-window{
+    width: 100%;
+    height: 100% !important;
+    // background-color: red;
+    display: flex;
+
+    iframe{  
+        flex: 1 !important;
+        border: none;
+    }
+}
